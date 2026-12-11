@@ -1,5 +1,7 @@
 # Outlast Media
 
+**Live:** https://outlast-media.vercel.app
+
 Marketing site and waitlist for a creative media agency.
 
 React 19 + TypeScript + Vite single-page app in [`frontend/`](frontend).
